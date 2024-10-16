@@ -748,3 +748,5 @@ Deploying a static restaurant website using Azure Services offers an efficient, 
   font-family: "Roboto";
   font-size: 14px;
 }
+
+![american-express-img](https://github.com/user-attachments/assets/b22de6a5-e4bb-47e2-81ba-7b3811a396dd)
